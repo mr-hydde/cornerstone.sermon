@@ -1,0 +1,9 @@
+
+{
+  "name": "Cornerstone Restoration - Sermon Platform",
+  "description": "A modern, AI-powered sermon management platform for Cornerstone Restoration Gospel Ministry, featuring automated transcription, summary generation, and devotional creation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
